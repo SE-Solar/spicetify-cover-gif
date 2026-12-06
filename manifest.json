@@ -1,0 +1,9 @@
+{
+  "name": "Cover GIF",
+  "description": "Put any GIF or looping video on the now-playing cover. It dances to the song's beat, and you can crop and zoom it like a profile picture.",
+  "preview": "preview.png",
+  "main": "coverGif.js",
+  "readme": "README.md",
+  "authors": [{ "name": "SE-Solar", "url": "https://github.com/SE-Solar" }],
+  "tags": ["cover", "gif", "animation", "beat"]
+}
